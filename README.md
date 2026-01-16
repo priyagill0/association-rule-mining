@@ -6,3 +6,10 @@ algorithms on a subset of the Online Retail dataset.
 🔗 [Project Report](./Data%20Mining%20-%20Assignment%202%20-%20Report.pdf)
   
 💻 [Source Code](./data-mining-assignment-2.py)
+
+## Technologies
+- Python
+- pandas
+- mlxtend
+- NumPy
+
